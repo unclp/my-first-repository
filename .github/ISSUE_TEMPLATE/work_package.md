@@ -1,5 +1,3 @@
-
----
 name: Work Package
 about: Define a structured and traceable development work package
 title: "[WP] "
